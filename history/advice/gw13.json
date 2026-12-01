@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T07:31:03+00:00",
+ "generated_at": "2026-12-01T16:30:47+00:00",
  "gw": 13,
  "deadline": "2026-12-01T18:30:00Z",
  "horizon": [
@@ -2629,8 +2629,8 @@
    "news": "Suspended until 13 Dec"
   }
  ],
- "mode": "morning",
- "deadline_run": false,
+ "mode": "deadline",
+ "deadline_run": true,
  "refresh_run": false,
- "emailed": false
+ "emailed": true
 }
