@@ -1,0 +1,201 @@
+{
+ "gw": 12,
+ "final": true,
+ "has_projections": true,
+ "result": {
+  "points": 51,
+  "gross": 51,
+  "hits": 0,
+  "average": 46,
+  "highest": 115,
+  "gw_rank": 3742995,
+  "overall_rank": 2116433,
+  "prev_overall_rank": 2168960,
+  "total": 701,
+  "top10k_total": 825,
+  "chip": null,
+  "bench_points": 19
+ },
+ "transfers": [],
+ "hit_cost": 0,
+ "captain": {
+  "name": "Haaland",
+  "chip": false,
+  "pts": 9,
+  "total": 18,
+  "xp": 5.67,
+  "best_name": "Tavernier",
+  "best_pts": 10,
+  "lost_vs_best": 1,
+  "model_pick": "Haaland",
+  "model_pick_xp": 5.67,
+  "model_pick_pts": 9,
+  "vs_model": 0
+ },
+ "bench": {
+  "points_left": 19,
+  "chip": false,
+  "hindsight_gain": 15,
+  "model_xi_gain": 15,
+  "model_xi_expected_gain": 1.740000000000002,
+  "model_changes": [
+   {
+    "in": "Kinsky",
+    "out": "Raya"
+   },
+   {
+    "in": "Justin",
+    "out": "Mbeumo"
+   },
+   {
+    "in": "Calvert-Lewin",
+    "out": "Kostoulas"
+   }
+  ]
+ },
+ "players": [
+  {
+   "name": "Tavernier",
+   "pos": "MID",
+   "xp": 4.84,
+   "pts": 10,
+   "minutes": 90,
+   "captain": false,
+   "cause": "3 bonuspoeng",
+   "kind": "flaks"
+  },
+  {
+   "name": "Gabriel",
+   "pos": "DEF",
+   "xp": 5.65,
+   "pts": 1,
+   "minutes": 90,
+   "captain": false,
+   "cause": "Laget slapp inn 2 mål",
+   "kind": "uflaks"
+  },
+  {
+   "name": "Kostoulas",
+   "pos": "FWD",
+   "xp": 3.96,
+   "pts": 0,
+   "minutes": 23,
+   "captain": false,
+   "cause": "Bare 23 minutter",
+   "kind": "modell"
+  },
+  {
+   "name": "Haaland",
+   "pos": "FWD",
+   "xp": 5.67,
+   "pts": 9,
+   "minutes": 90,
+   "captain": true,
+   "cause": "1 mål/målgivende på xG+xA 0.4",
+   "kind": "flaks"
+  },
+  {
+   "name": "De Cuyper",
+   "pos": "DEF",
+   "xp": 5.1,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": "Lite involvert i kampen",
+   "kind": "uflaks"
+  },
+  {
+   "name": "Mbeumo",
+   "pos": "MID",
+   "xp": 3.97,
+   "pts": 1,
+   "minutes": 45,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Mbeumo",
+   "pos": "MID",
+   "xp": 3.97,
+   "pts": 1,
+   "minutes": 45,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Groß",
+   "pos": "MID",
+   "xp": 4.94,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Van Hecke",
+   "pos": "DEF",
+   "xp": 4.63,
+   "pts": 7,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Rudoni",
+   "pos": "MID",
+   "xp": 4.24,
+   "pts": 2,
+   "minutes": 62,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Dewsbury-Hall",
+   "pos": "MID",
+   "xp": 4.38,
+   "pts": 6,
+   "minutes": 88,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Raya",
+   "pos": "GK",
+   "xp": 3.24,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  }
+ ],
+ "advice": {
+  "points": 67,
+  "xp": 58.85,
+  "captain": "Haaland",
+  "buys": [
+   "N.Jackson",
+   "Bogle"
+  ],
+  "sells": [
+   "Kostoulas",
+   "Tarkowski"
+  ],
+  "chip": null
+ },
+ "lessons": [
+  "Modellens startellever (Kinsky inn for Raya, Justin inn for Mbeumo, Calvert-Lewin inn for Kostoulas) var ventet å gi mer, og ga 15 poeng mer. Når laget avviker fra modellen, bør det være en grunn modellen ikke vet om (si den til Claude).",
+  "Modellen har bommet på spilletiden til Kostoulas i 2 av de siste 3 rundene. Vet du noe om rollen hans, si det til Claude."
+ ],
+ "summary": [
+  "GW12: 51 poeng (snitt 46), plass 2,17 mill → 2,12 mill.",
+  "Kaptein Haaland: 18 poeng; beste i laget var Tavernier med 10.",
+  "Modellens startellever (Kinsky inn for Raya, Justin inn for Mbeumo, Calvert-Lewin inn for Kostoulas) var ventet å gi mer, og ga 15 poeng mer. Når laget avviker fra modellen, bør det være en grunn modellen ikke vet om (si den til Claude)."
+ ]
+}
