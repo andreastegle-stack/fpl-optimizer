@@ -1,0 +1,198 @@
+{
+ "gw": 13,
+ "final": true,
+ "has_projections": true,
+ "result": {
+  "points": 46,
+  "gross": 46,
+  "hits": 0,
+  "average": 43,
+  "highest": 111,
+  "gw_rank": 4429501,
+  "overall_rank": 2173160,
+  "prev_overall_rank": 2116433,
+  "total": 747,
+  "top10k_total": 877,
+  "chip": null,
+  "bench_points": 5
+ },
+ "transfers": [],
+ "hit_cost": 0,
+ "captain": {
+  "name": "Haaland",
+  "chip": false,
+  "pts": 8,
+  "total": 16,
+  "xp": 6.67,
+  "best_name": "Rudoni",
+  "best_pts": 10,
+  "lost_vs_best": 2,
+  "model_pick": "Haaland",
+  "model_pick_xp": 6.67,
+  "model_pick_pts": 8,
+  "vs_model": 0
+ },
+ "bench": {
+  "points_left": 5,
+  "chip": false,
+  "hindsight_gain": -2,
+  "model_xi_gain": -8,
+  "model_xi_expected_gain": 1.1499999999999986,
+  "model_changes": [
+   {
+    "in": "Justin",
+    "out": "Mbeumo"
+   },
+   {
+    "in": "Calvert-Lewin",
+    "out": "Kostoulas"
+   }
+  ]
+ },
+ "players": [
+  {
+   "name": "Rudoni",
+   "pos": "MID",
+   "xp": 4.29,
+   "pts": 10,
+   "minutes": 90,
+   "captain": false,
+   "cause": "1 mål/målgivende på xG+xA 0.3",
+   "kind": "flaks"
+  },
+  {
+   "name": "Van Hecke",
+   "pos": "DEF",
+   "xp": 4.96,
+   "pts": 0,
+   "minutes": 45,
+   "captain": false,
+   "cause": "Bare 45 minutter",
+   "kind": "modell"
+  },
+  {
+   "name": "Tavernier",
+   "pos": "MID",
+   "xp": 4.77,
+   "pts": 1,
+   "minutes": 28,
+   "captain": false,
+   "cause": "Bare 28 minutter",
+   "kind": "modell"
+  },
+  {
+   "name": "Dewsbury-Hall",
+   "pos": "MID",
+   "xp": 4.67,
+   "pts": 1,
+   "minutes": 90,
+   "captain": false,
+   "cause": "Lite involvert i kampen",
+   "kind": "uflaks"
+  },
+  {
+   "name": "Gabriel",
+   "pos": "DEF",
+   "xp": 5.5,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": "Fikk sjanser (xG+xA 0.6), men ingen mål eller målgivende",
+   "kind": "uflaks"
+  },
+  {
+   "name": "Raya",
+   "pos": "GK",
+   "xp": 4.24,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Groß",
+   "pos": "MID",
+   "xp": 4.69,
+   "pts": 3,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Haaland",
+   "pos": "FWD",
+   "xp": 6.67,
+   "pts": 8,
+   "minutes": 90,
+   "captain": true,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Kostoulas",
+   "pos": "FWD",
+   "xp": 3.25,
+   "pts": 2,
+   "minutes": 62,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Mbeumo",
+   "pos": "MID",
+   "xp": 3.48,
+   "pts": 4,
+   "minutes": 45,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Mbeumo",
+   "pos": "MID",
+   "xp": 3.48,
+   "pts": 4,
+   "minutes": 45,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "De Cuyper",
+   "pos": "DEF",
+   "xp": 4.69,
+   "pts": 5,
+   "minutes": 69,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  }
+ ],
+ "advice": {
+  "points": 49,
+  "xp": 61.45,
+  "captain": "Haaland",
+  "buys": [
+   "Hill",
+   "Osula",
+   "Gibbs-White"
+  ],
+  "sells": [
+   "Kostoulas",
+   "Tarkowski",
+   "Mbeumo"
+  ],
+  "chip": null
+ },
+ "lessons": [
+  "Modellen har bommet på spilletiden til Kostoulas i 2 av de siste 3 rundene. Vet du noe om rollen hans, si det til Claude."
+ ],
+ "summary": [
+  "GW13: 46 poeng (snitt 43), plass 2,12 mill → 2,17 mill.",
+  "Kaptein Haaland: 16 poeng; beste i laget var Rudoni med 10.",
+  "Modellen har bommet på spilletiden til Kostoulas i 2 av de siste 3 rundene. Vet du noe om rollen hans, si det til Claude."
+ ]
+}
