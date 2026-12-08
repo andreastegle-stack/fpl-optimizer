@@ -1,0 +1,212 @@
+{
+ "gw": 14,
+ "final": true,
+ "has_projections": true,
+ "result": {
+  "points": 59,
+  "gross": 59,
+  "hits": 0,
+  "average": 48,
+  "highest": 122,
+  "gw_rank": 2189687,
+  "overall_rank": 1760548,
+  "prev_overall_rank": 2173160,
+  "total": 806,
+  "top10k_total": 934,
+  "chip": null,
+  "bench_points": 19
+ },
+ "transfers": [
+  {
+   "in": "Osula",
+   "out": "Kostoulas",
+   "pts_in": 2,
+   "pts_out": 1,
+   "xp_in": 5.08,
+   "xp_out": 3.38,
+   "exp_gain_horizon": 8.919999999999998
+  },
+  {
+   "in": "Wirtz",
+   "out": "Mbeumo",
+   "pts_in": 2,
+   "pts_out": 2,
+   "xp_in": 4.69,
+   "xp_out": 3.22,
+   "exp_gain_horizon": 11.86
+  },
+  {
+   "in": "Mfuni",
+   "out": "Tarkowski",
+   "pts_in": 1,
+   "pts_out": 0,
+   "xp_in": 3.97,
+   "xp_out": 0.0,
+   "exp_gain_horizon": 14.18
+  }
+ ],
+ "hit_cost": 0,
+ "captain": {
+  "name": "Haaland",
+  "chip": false,
+  "pts": 6,
+  "total": 12,
+  "xp": 6.24,
+  "best_name": "Calvert-Lewin",
+  "best_pts": 13,
+  "lost_vs_best": 7,
+  "model_pick": "Haaland",
+  "model_pick_xp": 6.24,
+  "model_pick_pts": 6,
+  "vs_model": 0
+ },
+ "bench": {
+  "points_left": 19,
+  "chip": false,
+  "hindsight_gain": 12,
+  "model_xi_gain": 5,
+  "model_xi_expected_gain": 1.1700000000000017,
+  "model_changes": [
+   {
+    "in": "De Cuyper",
+    "out": "Mfuni"
+   }
+  ]
+ },
+ "players": [
+  {
+   "name": "Calvert-Lewin",
+   "pos": "FWD",
+   "xp": 4.69,
+   "pts": 13,
+   "minutes": 90,
+   "captain": false,
+   "cause": "2 mål/målgivende på xG+xA 0.9",
+   "kind": "flaks"
+  },
+  {
+   "name": "Dewsbury-Hall",
+   "pos": "MID",
+   "xp": 4.85,
+   "pts": 10,
+   "minutes": 90,
+   "captain": false,
+   "cause": "3 bonuspoeng",
+   "kind": "flaks"
+  },
+  {
+   "name": "Gabriel",
+   "pos": "DEF",
+   "xp": 5.77,
+   "pts": 10,
+   "minutes": 90,
+   "captain": false,
+   "cause": "1 mål/målgivende på xG+xA 0.1",
+   "kind": "flaks"
+  },
+  {
+   "name": "Osula",
+   "pos": "FWD",
+   "xp": 5.08,
+   "pts": 2,
+   "minutes": 79,
+   "captain": false,
+   "cause": "Lite involvert i kampen",
+   "kind": "uflaks"
+  },
+  {
+   "name": "Justin",
+   "pos": "DEF",
+   "xp": 4.07,
+   "pts": 1,
+   "minutes": 75,
+   "captain": false,
+   "cause": "Lite involvert i kampen",
+   "kind": "uflaks"
+  },
+  {
+   "name": "Mfuni",
+   "pos": "DEF",
+   "xp": 3.97,
+   "pts": 1,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Tavernier",
+   "pos": "MID",
+   "xp": 4.72,
+   "pts": 2,
+   "minutes": 75,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Wirtz",
+   "pos": "MID",
+   "xp": 4.69,
+   "pts": 2,
+   "minutes": 82,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Groß",
+   "pos": "MID",
+   "xp": 5.22,
+   "pts": 3,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Raya",
+   "pos": "GK",
+   "xp": 4.41,
+   "pts": 3,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Haaland",
+   "pos": "FWD",
+   "xp": 6.24,
+   "pts": 6,
+   "minutes": 90,
+   "captain": true,
+   "cause": null,
+   "kind": null
+  }
+ ],
+ "advice": {
+  "points": 64,
+  "xp": 62.36,
+  "captain": "Haaland",
+  "buys": [
+   "Hill",
+   "Barnes",
+   "Osula"
+  ],
+  "sells": [
+   "Kostoulas",
+   "Tarkowski",
+   "Mbeumo"
+  ],
+  "chip": null
+ },
+ "lessons": [
+  "Modellens startellever (De Cuyper inn for Mfuni) var ventet å gi mer, og ga 5 poeng mer. Når laget avviker fra modellen, bør det være en grunn modellen ikke vet om (si den til Claude)."
+ ],
+ "summary": [
+  "GW14: 59 poeng (snitt 48), plass 2,17 mill → 1,76 mill.",
+  "Kaptein Haaland: 12 poeng; beste i laget var Calvert-Lewin med 13.",
+  "Modellens startellever (De Cuyper inn for Mfuni) var ventet å gi mer, og ga 5 poeng mer. Når laget avviker fra modellen, bør det være en grunn modellen ikke vet om (si den til Claude)."
+ ]
+}
