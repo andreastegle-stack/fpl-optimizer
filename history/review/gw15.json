@@ -1,0 +1,191 @@
+{
+ "gw": 15,
+ "final": true,
+ "has_projections": true,
+ "result": {
+  "points": 38,
+  "gross": 38,
+  "hits": 0,
+  "average": 55,
+  "highest": 145,
+  "gw_rank": 9719984,
+  "overall_rank": 2692922,
+  "prev_overall_rank": 1760548,
+  "total": 844,
+  "top10k_total": 1002,
+  "chip": null,
+  "bench_points": 7
+ },
+ "transfers": [],
+ "hit_cost": 0,
+ "captain": {
+  "name": "Haaland",
+  "chip": false,
+  "pts": 6,
+  "total": 12,
+  "xp": 6.22,
+  "best_name": "Groß",
+  "best_pts": 10,
+  "lost_vs_best": 4,
+  "model_pick": "Haaland",
+  "model_pick_xp": 6.22,
+  "model_pick_pts": 6,
+  "vs_model": 0
+ },
+ "bench": {
+  "points_left": 7,
+  "chip": false,
+  "hindsight_gain": 8,
+  "model_xi_gain": 0,
+  "model_xi_expected_gain": 1.5700000000000074,
+  "model_changes": [
+   {
+    "in": "Van Hecke",
+    "out": "Mfuni"
+   },
+   {
+    "in": "Osula",
+    "out": "Tavernier"
+   }
+  ]
+ },
+ "players": [
+  {
+   "name": "Groß",
+   "pos": "MID",
+   "xp": 4.86,
+   "pts": 10,
+   "minutes": 90,
+   "captain": false,
+   "cause": "3 bonuspoeng",
+   "kind": "flaks"
+  },
+  {
+   "name": "Mfuni",
+   "pos": "DEF",
+   "xp": 3.87,
+   "pts": -1,
+   "minutes": 90,
+   "captain": false,
+   "cause": "Laget slapp inn 6 mål",
+   "kind": "uflaks"
+  },
+  {
+   "name": "Mfuni",
+   "pos": "DEF",
+   "xp": 3.87,
+   "pts": -1,
+   "minutes": 90,
+   "captain": false,
+   "cause": "Laget slapp inn 6 mål",
+   "kind": "uflaks"
+  },
+  {
+   "name": "Gabriel",
+   "pos": "DEF",
+   "xp": 5.89,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": "Lite involvert i kampen",
+   "kind": "uflaks"
+  },
+  {
+   "name": "De Cuyper",
+   "pos": "DEF",
+   "xp": 4.87,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Dewsbury-Hall",
+   "pos": "MID",
+   "xp": 4.46,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Calvert-Lewin",
+   "pos": "FWD",
+   "xp": 4.43,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Raya",
+   "pos": "GK",
+   "xp": 4.37,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Rudoni",
+   "pos": "MID",
+   "xp": 4.35,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Wirtz",
+   "pos": "MID",
+   "xp": 4.91,
+   "pts": 3,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Tavernier",
+   "pos": "MID",
+   "xp": 3.79,
+   "pts": 2,
+   "minutes": 71,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Haaland",
+   "pos": "FWD",
+   "xp": 6.22,
+   "pts": 6,
+   "minutes": 90,
+   "captain": true,
+   "cause": null,
+   "kind": null
+  }
+ ],
+ "advice": {
+  "points": 38,
+  "xp": 60.5,
+  "captain": "Haaland",
+  "buys": [
+   "Gibbs-White"
+  ],
+  "sells": [
+   "Tavernier"
+  ],
+  "chip": null
+ },
+ "lessons": [],
+ "summary": [
+  "GW15: 38 poeng (snitt 55), plass 1,76 mill → 2,69 mill.",
+  "Kaptein Haaland: 12 poeng; beste i laget var Groß med 10."
+ ]
+}
