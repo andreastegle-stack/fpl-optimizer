@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:49:40+00:00",
+ "generated_at": "2026-12-19T08:24:29+00:00",
  "gw": 16,
  "deadline": "2026-12-19T11:00:00Z",
  "horizon": [
@@ -3332,8 +3332,8 @@
    "news": "Knock - 75% chance of playing"
   }
  ],
- "mode": "morning",
- "deadline_run": false,
+ "mode": "deadline",
+ "deadline_run": true,
  "refresh_run": false,
- "emailed": false
+ "emailed": true
 }
