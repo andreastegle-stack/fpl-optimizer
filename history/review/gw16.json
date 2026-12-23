@@ -1,0 +1,185 @@
+{
+ "gw": 16,
+ "final": true,
+ "has_projections": true,
+ "result": {
+  "points": 80,
+  "gross": 80,
+  "hits": 0,
+  "average": 68,
+  "highest": 155,
+  "gw_rank": 3126563,
+  "overall_rank": 2634624,
+  "prev_overall_rank": 2692922,
+  "total": 924,
+  "top10k_total": 1093,
+  "chip": null,
+  "bench_points": 12
+ },
+ "transfers": [],
+ "hit_cost": 0,
+ "captain": {
+  "name": "Haaland",
+  "chip": false,
+  "pts": 13,
+  "total": 26,
+  "xp": 6.68,
+  "best_name": "De Cuyper",
+  "best_pts": 14,
+  "lost_vs_best": 1,
+  "model_pick": "Haaland",
+  "model_pick_xp": 6.68,
+  "model_pick_pts": 13,
+  "vs_model": 0
+ },
+ "bench": {
+  "points_left": 12,
+  "chip": false,
+  "hindsight_gain": 6,
+  "model_xi_gain": 1,
+  "model_xi_expected_gain": 0.75,
+  "model_changes": [
+   {
+    "in": "Mfuni",
+    "out": "Van Hecke"
+   },
+   {
+    "in": "Osula",
+    "out": "Calvert-Lewin"
+   }
+  ]
+ },
+ "players": [
+  {
+   "name": "De Cuyper",
+   "pos": "DEF",
+   "xp": 5.13,
+   "pts": 14,
+   "minutes": 86,
+   "captain": false,
+   "cause": "2 mål/målgivende på xG+xA 0.8",
+   "kind": "flaks"
+  },
+  {
+   "name": "Calvert-Lewin",
+   "pos": "FWD",
+   "xp": 3.67,
+   "pts": 11,
+   "minutes": 90,
+   "captain": false,
+   "cause": "3 bonuspoeng",
+   "kind": "flaks"
+  },
+  {
+   "name": "Haaland",
+   "pos": "FWD",
+   "xp": 6.68,
+   "pts": 13,
+   "minutes": 90,
+   "captain": true,
+   "cause": "2 mål/målgivende på xG+xA 1.2",
+   "kind": "flaks"
+  },
+  {
+   "name": "Gabriel",
+   "pos": "DEF",
+   "xp": 6.16,
+   "pts": 3,
+   "minutes": 90,
+   "captain": false,
+   "cause": "Laget slapp inn 2 mål",
+   "kind": "uflaks"
+  },
+  {
+   "name": "Groß",
+   "pos": "MID",
+   "xp": 5.32,
+   "pts": 8,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Dewsbury-Hall",
+   "pos": "MID",
+   "xp": 4.66,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Raya",
+   "pos": "GK",
+   "xp": 4.53,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Rudoni",
+   "pos": "MID",
+   "xp": 4.32,
+   "pts": 2,
+   "minutes": 63,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Tavernier",
+   "pos": "MID",
+   "xp": 4.33,
+   "pts": 3,
+   "minutes": 80,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Wirtz",
+   "pos": "MID",
+   "xp": 4.86,
+   "pts": 6,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Van Hecke",
+   "pos": "DEF",
+   "xp": 3.0,
+   "pts": 3,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  }
+ ],
+ "advice": {
+  "points": 72,
+  "xp": 62.61,
+  "captain": "Haaland",
+  "buys": [
+   "Hill",
+   "Guéhi",
+   "Bruno G."
+  ],
+  "sells": [
+   "Tavernier",
+   "Van Hecke",
+   "Justin"
+  ],
+  "chip": null
+ },
+ "lessons": [],
+ "summary": [
+  "GW16: 80 poeng (snitt 68), plass 2,69 mill → 2,63 mill.",
+  "Kaptein Haaland: 26 poeng; beste i laget var De Cuyper med 14."
+ ]
+}
