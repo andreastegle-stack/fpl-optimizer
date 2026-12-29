@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:01:04+00:00",
+ "generated_at": "2026-12-29T17:21:06+00:00",
  "gw": 18,
  "deadline": "2026-12-29T18:00:00Z",
  "horizon": [
@@ -1476,7 +1476,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "form": 3.3,
+   "form": 3.8,
    "xp": {
     "18": 5.96,
     "19": 5.96,
@@ -1539,7 +1539,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "form": 4.7,
+   "form": 5.4,
    "xp": {
     "18": 4.76,
     "19": 4.76,
@@ -3485,8 +3485,8 @@
   }
  },
  "flags": [],
- "mode": "deadline",
+ "mode": "refresh",
  "deadline_run": true,
- "refresh_run": false,
+ "refresh_run": true,
  "emailed": true
 }
