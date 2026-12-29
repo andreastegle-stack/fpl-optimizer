@@ -1,0 +1,204 @@
+{
+ "gw": 17,
+ "final": true,
+ "has_projections": true,
+ "result": {
+  "points": 53,
+  "gross": 53,
+  "hits": 0,
+  "average": 60,
+  "highest": 136,
+  "gw_rank": 8496692,
+  "overall_rank": 3057367,
+  "prev_overall_rank": 2634624,
+  "total": 977,
+  "top10k_total": 1161,
+  "chip": null,
+  "bench_points": 13
+ },
+ "transfers": [
+  {
+   "in": "Barnes",
+   "out": "Rudoni",
+   "pts_in": 2,
+   "pts_out": 0,
+   "xp_in": 4.7,
+   "xp_out": 3.1,
+   "exp_gain_horizon": 6.619999999999997
+  },
+  {
+   "in": "O.Dango",
+   "out": "Tavernier",
+   "pts_in": 1,
+   "pts_out": 2,
+   "xp_in": 5.16,
+   "xp_out": 4.0,
+   "exp_gain_horizon": 5.010000000000002
+  },
+  {
+   "in": "Hill",
+   "out": "Van Hecke",
+   "pts_in": 4,
+   "pts_out": 9,
+   "xp_in": 4.62,
+   "xp_out": 3.15,
+   "exp_gain_horizon": 9.259999999999998
+  }
+ ],
+ "hit_cost": 0,
+ "captain": {
+  "name": "Haaland",
+  "chip": false,
+  "pts": 12,
+  "total": 24,
+  "xp": 6.85,
+  "best_name": "Haaland",
+  "best_pts": 12,
+  "lost_vs_best": 0,
+  "model_pick": "Haaland",
+  "model_pick_xp": 6.85,
+  "model_pick_pts": 12,
+  "vs_model": 0
+ },
+ "bench": {
+  "points_left": 13,
+  "chip": false,
+  "hindsight_gain": 8,
+  "model_xi_gain": 0,
+  "model_xi_expected_gain": 0.0,
+  "model_changes": []
+ },
+ "players": [
+  {
+   "name": "Haaland",
+   "pos": "FWD",
+   "xp": 6.85,
+   "pts": 12,
+   "minutes": 90,
+   "captain": true,
+   "cause": "2 mål/målgivende på xG+xA 0.9",
+   "kind": "flaks"
+  },
+  {
+   "name": "De Cuyper",
+   "pos": "DEF",
+   "xp": 5.35,
+   "pts": 10,
+   "minutes": 80,
+   "captain": false,
+   "cause": "Holdt nullen",
+   "kind": "flaks"
+  },
+  {
+   "name": "O.Dango",
+   "pos": "MID",
+   "xp": 5.16,
+   "pts": 1,
+   "minutes": 58,
+   "captain": false,
+   "cause": "Bare 58 minutter",
+   "kind": "modell"
+  },
+  {
+   "name": "Gabriel",
+   "pos": "DEF",
+   "xp": 6.07,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": "Lite involvert i kampen",
+   "kind": "uflaks"
+  },
+  {
+   "name": "Wirtz",
+   "pos": "MID",
+   "xp": 4.89,
+   "pts": 1,
+   "minutes": 19,
+   "captain": false,
+   "cause": "Bare 19 minutter",
+   "kind": "modell"
+  },
+  {
+   "name": "Dewsbury-Hall",
+   "pos": "MID",
+   "xp": 4.99,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Calvert-Lewin",
+   "pos": "FWD",
+   "xp": 4.8,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Barnes",
+   "pos": "MID",
+   "xp": 4.7,
+   "pts": 2,
+   "minutes": 84,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Raya",
+   "pos": "GK",
+   "xp": 4.57,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Groß",
+   "pos": "MID",
+   "xp": 5.42,
+   "pts": 3,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Hill",
+   "pos": "DEF",
+   "xp": 4.62,
+   "pts": 4,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  }
+ ],
+ "advice": {
+  "points": 53,
+  "xp": 64.28,
+  "captain": "Haaland",
+  "buys": [
+   "Hill",
+   "O.Dango",
+   "Barnes"
+  ],
+  "sells": [
+   "Tavernier",
+   "Van Hecke",
+   "Rudoni"
+  ],
+  "chip": null
+ },
+ "lessons": [],
+ "summary": [
+  "GW17: 53 poeng (snitt 60), plass 2,63 mill → 3,06 mill.",
+  "Kaptein Haaland: 24 poeng."
+ ]
+}
