@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T10:19:22+00:00",
+ "generated_at": "2026-12-29T16:01:04+00:00",
  "gw": 18,
  "deadline": "2026-12-29T18:00:00Z",
  "horizon": [
@@ -1602,7 +1602,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "form": 5.0,
+   "form": 5.2,
    "xp": {
     "18": 4.86,
     "19": 4.6,
@@ -1791,7 +1791,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "form": 6.3,
+   "form": 7.2,
    "xp": {
     "18": 4.48,
     "19": 4.73,
@@ -1854,7 +1854,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "form": 6.5,
+   "form": 7.4,
    "xp": {
     "18": 5.1,
     "19": 5.41,
@@ -1917,7 +1917,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "form": 4.8,
+   "form": 5.4,
    "xp": {
     "18": 5.05,
     "19": 5.35,
@@ -2106,7 +2106,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "form": 3.8,
+   "form": 3.4,
    "xp": {
     "18": 4.39,
     "19": 4.39,
@@ -2169,7 +2169,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "form": 3.5,
+   "form": 3.8,
    "xp": {
     "18": 3.97,
     "19": 3.97,
@@ -2232,7 +2232,7 @@
    "status": "a",
    "chance": 100,
    "news": "",
-   "form": 4.8,
+   "form": 5.2,
    "xp": {
     "18": 4.05,
     "19": 4.05,
@@ -2295,7 +2295,7 @@
    "status": "a",
    "chance": 100,
    "news": "",
-   "form": 2.5,
+   "form": 2.8,
    "xp": {
     "18": 3.16,
     "19": 3.16,
@@ -2358,7 +2358,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "form": 4.0,
+   "form": 2.2,
    "xp": {
     "18": 3.53,
     "19": 3.53,
@@ -2610,7 +2610,7 @@
    "status": "a",
    "chance": 100,
    "news": "",
-   "form": 4.8,
+   "form": 4.4,
    "xp": {
     "18": 4.22,
     "19": 4.46,
@@ -2799,7 +2799,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "form": 8.2,
+   "form": 8.0,
    "xp": {
     "18": 5.17,
     "19": 4.59,
@@ -2862,7 +2862,7 @@
    "status": "a",
    "chance": 100,
    "news": "",
-   "form": 1.2,
+   "form": 1.0,
    "xp": {
     "18": 2.44,
     "19": 2.21,
@@ -2988,7 +2988,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "form": 4.0,
+   "form": 3.6,
    "xp": {
     "18": 3.5,
     "19": 3.33,
@@ -3051,7 +3051,7 @@
    "status": "a",
    "chance": 100,
    "news": "",
-   "form": 5.5,
+   "form": 6.4,
    "xp": {
     "18": 4.8,
     "19": 5.08,
@@ -3114,7 +3114,7 @@
    "status": "a",
    "chance": 100,
    "news": "",
-   "form": 4.8,
+   "form": 5.6,
    "xp": {
     "18": 4.53,
     "19": 4.53,
@@ -3177,7 +3177,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "form": 5.8,
+   "form": 7.0,
    "xp": {
     "18": 3.83,
     "19": 3.83,
@@ -3240,7 +3240,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "form": 5.5,
+   "form": 6.0,
    "xp": {
     "18": 4.1,
     "19": 4.1,
@@ -3303,7 +3303,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "form": 4.8,
+   "form": 5.6,
    "xp": {
     "18": 4.27,
     "19": 4.27,
@@ -3366,7 +3366,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "form": 3.5,
+   "form": 3.8,
    "xp": {
     "18": 3.89,
     "19": 3.89,
@@ -3485,8 +3485,8 @@
   }
  },
  "flags": [],
- "mode": "morning",
- "deadline_run": false,
+ "mode": "deadline",
+ "deadline_run": true,
  "refresh_run": false,
- "emailed": false
+ "emailed": true
 }
