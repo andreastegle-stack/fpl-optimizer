@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:30:42+00:00",
+ "generated_at": "2027-01-01T17:50:39+00:00",
  "gw": 19,
  "deadline": "2027-01-01T18:30:00Z",
  "horizon": [
@@ -2975,8 +2975,8 @@
    "news": "Head injury - 75% chance of playing"
   }
  ],
- "mode": "deadline",
+ "mode": "refresh",
  "deadline_run": true,
- "refresh_run": false,
+ "refresh_run": true,
  "emailed": true
 }
