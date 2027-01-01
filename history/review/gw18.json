@@ -1,0 +1,190 @@
+{
+ "gw": 18,
+ "final": true,
+ "has_projections": true,
+ "result": {
+  "points": 45,
+  "gross": 45,
+  "hits": 0,
+  "average": 56,
+  "highest": 140,
+  "gw_rank": 8742129,
+  "overall_rank": 3520214,
+  "prev_overall_rank": 3057367,
+  "total": 1022,
+  "top10k_total": 1239,
+  "chip": null,
+  "bench_points": 7
+ },
+ "transfers": [
+  {
+   "in": "Ødegaard",
+   "out": "Wirtz",
+   "pts_in": 4,
+   "pts_out": 16,
+   "xp_in": 4.76,
+   "xp_out": 4.22,
+   "exp_gain_horizon": 1.2600000000000016
+  },
+  {
+   "in": "Vuskovic",
+   "out": "Justin",
+   "pts_in": 4,
+   "pts_out": 12,
+   "xp_in": 4.8,
+   "xp_out": 3.62,
+   "exp_gain_horizon": 6.800000000000001
+  }
+ ],
+ "hit_cost": 0,
+ "captain": {
+  "name": "Haaland",
+  "chip": false,
+  "pts": 2,
+  "total": 4,
+  "xp": 6.99,
+  "best_name": "Barnes",
+  "best_pts": 15,
+  "lost_vs_best": 13,
+  "model_pick": "Haaland",
+  "model_pick_xp": 6.99,
+  "model_pick_pts": 2,
+  "vs_model": 0
+ },
+ "bench": {
+  "points_left": 7,
+  "chip": false,
+  "hindsight_gain": 4,
+  "model_xi_gain": 0,
+  "model_xi_expected_gain": 0.0,
+  "model_changes": []
+ },
+ "players": [
+  {
+   "name": "Barnes",
+   "pos": "MID",
+   "xp": 5.17,
+   "pts": 15,
+   "minutes": 90,
+   "captain": false,
+   "cause": "2 mål/målgivende på xG+xA 0.8",
+   "kind": "flaks"
+  },
+  {
+   "name": "Haaland",
+   "pos": "FWD",
+   "xp": 6.99,
+   "pts": 2,
+   "minutes": 90,
+   "captain": true,
+   "cause": "Lite involvert i kampen",
+   "kind": "uflaks"
+  },
+  {
+   "name": "Hill",
+   "pos": "DEF",
+   "xp": 4.86,
+   "pts": 0,
+   "minutes": 44,
+   "captain": false,
+   "cause": "Bare 44 minutter",
+   "kind": "modell"
+  },
+  {
+   "name": "Gabriel",
+   "pos": "DEF",
+   "xp": 5.96,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": "Lite involvert i kampen",
+   "kind": "uflaks"
+  },
+  {
+   "name": "O.Dango",
+   "pos": "MID",
+   "xp": 4.67,
+   "pts": 1,
+   "minutes": 17,
+   "captain": false,
+   "cause": "Bare 17 minutter",
+   "kind": "modell"
+  },
+  {
+   "name": "De Cuyper",
+   "pos": "DEF",
+   "xp": 5.1,
+   "pts": 2,
+   "minutes": 67,
+   "captain": false,
+   "cause": "Lite involvert i kampen",
+   "kind": "uflaks"
+  },
+  {
+   "name": "Raya",
+   "pos": "GK",
+   "xp": 4.51,
+   "pts": 2,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Calvert-Lewin",
+   "pos": "FWD",
+   "xp": 4.81,
+   "pts": 6,
+   "minutes": 66,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Vuskovic",
+   "pos": "DEF",
+   "xp": 4.8,
+   "pts": 4,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Ødegaard",
+   "pos": "MID",
+   "xp": 4.76,
+   "pts": 4,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  },
+  {
+   "name": "Groß",
+   "pos": "MID",
+   "xp": 5.05,
+   "pts": 5,
+   "minutes": 90,
+   "captain": false,
+   "cause": null,
+   "kind": null
+  }
+ ],
+ "advice": {
+  "points": 56,
+  "xp": 62.72,
+  "captain": "Haaland",
+  "buys": [],
+  "sells": [],
+  "chip": null
+ },
+ "lessons": [
+  "Modellen har bommet på spilletiden til O.Dango i 2 av de siste 3 rundene. Vet du noe om rollen hans, si det til Claude."
+ ],
+ "summary": [
+  "GW18: 45 poeng (snitt 56), plass 3,06 mill → 3,52 mill.",
+  "Kaptein Haaland: 4 poeng; beste i laget var Barnes med 15.",
+  "Modellen har bommet på spilletiden til O.Dango i 2 av de siste 3 rundene. Vet du noe om rollen hans, si det til Claude."
+ ]
+}
