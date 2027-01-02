@@ -1,0 +1,2575 @@
+{
+ "generated_at": "2027-01-02T08:14:55+00:00",
+ "gw": 20,
+ "deadline": "2027-01-05T18:00:00Z",
+ "horizon": [
+  20,
+  21,
+  22,
+  23,
+  24,
+  25
+ ],
+ "projection_source": "baseline",
+ "entry": {
+  "id": 5843001,
+  "name": "Suveren"
+ },
+ "state": {
+  "last_deadline": 19,
+  "squad": [
+   1,
+   4,
+   115,
+   60,
+   504,
+   15,
+   95,
+   124,
+   453,
+   346,
+   411,
+   496,
+   236,
+   656,
+   465
+  ],
+  "bank": 0.0,
+  "free_transfers": 2,
+  "pending": [],
+  "pending_hit_cost": 0,
+  "ignored_pending": [
+   {
+    "event": 7,
+    "out": 497,
+    "out_name": "Dubravka",
+    "in": 572,
+    "in_name": "Tzolakis",
+    "recorded": "2026-10-15"
+   }
+  ]
+ },
+ "chips": [
+  {
+   "name": "wildcard",
+   "label": "Wildcard",
+   "start": 2,
+   "stop": 19,
+   "used": 9,
+   "allowed_now": false,
+   "hold_value": null
+  },
+  {
+   "name": "wildcard",
+   "label": "Wildcard",
+   "start": 20,
+   "stop": 38,
+   "used": null,
+   "allowed_now": true,
+   "hold_value": 25.0
+  },
+  {
+   "name": "freehit",
+   "label": "Free Hit",
+   "start": 2,
+   "stop": 19,
+   "used": null,
+   "allowed_now": false,
+   "hold_value": null
+  },
+  {
+   "name": "bboost",
+   "label": "Bench Boost",
+   "start": 1,
+   "stop": 19,
+   "used": 10,
+   "allowed_now": false,
+   "hold_value": null
+  },
+  {
+   "name": "3xc",
+   "label": "Triple Captain",
+   "start": 1,
+   "stop": 19,
+   "used": 7,
+   "allowed_now": false,
+   "hold_value": null
+  },
+  {
+   "name": "freehit",
+   "label": "Free Hit",
+   "start": 20,
+   "stop": 38,
+   "used": null,
+   "allowed_now": false,
+   "hold_value": 0.0
+  },
+  {
+   "name": "bboost",
+   "label": "Bench Boost",
+   "start": 20,
+   "stop": 38,
+   "used": null,
+   "allowed_now": true,
+   "hold_value": 9.4
+  },
+  {
+   "name": "3xc",
+   "label": "Triple Captain",
+   "start": 20,
+   "stop": 38,
+   "used": null,
+   "allowed_now": true,
+   "hold_value": 5.9
+  }
+ ],
+ "recommended": {
+  "label": "recommended",
+  "objective": 257.34,
+  "xp_next": 51.67,
+  "xp_horizon": 333.39,
+  "weeks": [
+   {
+    "gw": 20,
+    "buys": [
+     229,
+     339
+    ],
+    "sells": [
+     60,
+     95
+    ],
+    "chip": null,
+    "squad": [
+     1,
+     4,
+     15,
+     115,
+     124,
+     229,
+     236,
+     339,
+     346,
+     411,
+     453,
+     465,
+     496,
+     504,
+     656
+    ],
+    "lineup": [
+     1,
+     4,
+     229,
+     115,
+     504,
+     236,
+     339,
+     453,
+     124,
+     411,
+     346
+    ],
+    "bench": [
+     496,
+     15,
+     656,
+     465
+    ],
+    "captain": 411,
+    "vice": 346,
+    "hits": 0,
+    "free_transfers": 2,
+    "bank": 14,
+    "xp": 51.67
+   },
+   {
+    "gw": 21,
+    "buys": [
+     166
+    ],
+    "sells": [
+     465
+    ],
+    "chip": "bboost",
+    "squad": [
+     1,
+     4,
+     15,
+     115,
+     124,
+     166,
+     229,
+     236,
+     339,
+     346,
+     411,
+     453,
+     496,
+     504,
+     656
+    ],
+    "lineup": [
+     1,
+     229,
+     4,
+     115,
+     236,
+     339,
+     453,
+     124,
+     411,
+     346,
+     166
+    ],
+    "bench": [
+     496,
+     15,
+     504,
+     656
+    ],
+    "captain": 411,
+    "vice": 346,
+    "hits": 0,
+    "free_transfers": 1,
+    "bank": 2,
+    "xp": 67.47
+   },
+   {
+    "gw": 22,
+    "buys": [
+     385
+    ],
+    "sells": [
+     1
+    ],
+    "chip": null,
+    "squad": [
+     4,
+     15,
+     115,
+     124,
+     166,
+     229,
+     236,
+     339,
+     346,
+     385,
+     411,
+     453,
+     496,
+     504,
+     656
+    ],
+    "lineup": [
+     385,
+     4,
+     229,
+     115,
+     236,
+     339,
+     124,
+     15,
+     411,
+     346,
+     166
+    ],
+    "bench": [
+     496,
+     504,
+     453,
+     656
+    ],
+    "captain": 411,
+    "vice": 346,
+    "hits": 0,
+    "free_transfers": 1,
+    "bank": 11,
+    "xp": 52.59
+   },
+   {
+    "gw": 23,
+    "buys": [],
+    "sells": [],
+    "chip": null,
+    "squad": [
+     4,
+     15,
+     115,
+     124,
+     166,
+     229,
+     236,
+     339,
+     346,
+     385,
+     411,
+     453,
+     496,
+     504,
+     656
+    ],
+    "lineup": [
+     385,
+     229,
+     115,
+     4,
+     339,
+     236,
+     124,
+     453,
+     346,
+     411,
+     166
+    ],
+    "bench": [
+     496,
+     504,
+     15,
+     656
+    ],
+    "captain": 346,
+    "vice": 411,
+    "hits": 0,
+    "free_transfers": 1,
+    "bank": 11,
+    "xp": 52.96
+   },
+   {
+    "gw": 24,
+    "buys": [],
+    "sells": [],
+    "chip": null,
+    "squad": [
+     4,
+     15,
+     115,
+     124,
+     166,
+     229,
+     236,
+     339,
+     346,
+     385,
+     411,
+     453,
+     496,
+     504,
+     656
+    ],
+    "lineup": [
+     385,
+     229,
+     4,
+     115,
+     236,
+     339,
+     453,
+     124,
+     411,
+     346,
+     166
+    ],
+    "bench": [
+     496,
+     504,
+     15,
+     656
+    ],
+    "captain": 411,
+    "vice": 346,
+    "hits": 0,
+    "free_transfers": 2,
+    "bank": 11,
+    "xp": 54.46
+   },
+   {
+    "gw": 25,
+    "buys": [],
+    "sells": [],
+    "chip": null,
+    "squad": [
+     4,
+     15,
+     115,
+     124,
+     166,
+     229,
+     236,
+     339,
+     346,
+     385,
+     411,
+     453,
+     496,
+     504,
+     656
+    ],
+    "lineup": [
+     385,
+     4,
+     229,
+     115,
+     236,
+     339,
+     453,
+     124,
+     411,
+     346,
+     166
+    ],
+    "bench": [
+     496,
+     15,
+     504,
+     656
+    ],
+    "captain": 411,
+    "vice": 346,
+    "hits": 0,
+    "free_transfers": 3,
+    "bank": 11,
+    "xp": 54.25
+   }
+  ]
+ },
+ "alternatives": [
+  {
+   "label": "roll",
+   "objective": 255.47,
+   "xp_next": 49.71,
+   "xp_horizon": 331.44,
+   "weeks": [
+    {
+     "gw": 20,
+     "buys": [],
+     "sells": [],
+     "chip": null,
+     "squad": [
+      1,
+      4,
+      15,
+      60,
+      95,
+      115,
+      124,
+      236,
+      346,
+      411,
+      453,
+      465,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      1,
+      4,
+      115,
+      504,
+      656,
+      236,
+      453,
+      124,
+      15,
+      411,
+      346
+     ],
+     "bench": [
+      496,
+      95,
+      60,
+      465
+     ],
+     "captain": 411,
+     "vice": 346,
+     "hits": 0,
+     "free_transfers": 2,
+     "bank": 0,
+     "xp": 49.71
+    },
+    {
+     "gw": 21,
+     "buys": [
+      166,
+      229,
+      339
+     ],
+     "sells": [
+      60,
+      95,
+      465
+     ],
+     "chip": "bboost",
+     "squad": [
+      1,
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      1,
+      229,
+      4,
+      115,
+      236,
+      339,
+      453,
+      124,
+      411,
+      346,
+      166
+     ],
+     "bench": [
+      496,
+      15,
+      504,
+      656
+     ],
+     "captain": 411,
+     "vice": 346,
+     "hits": 0,
+     "free_transfers": 3,
+     "bank": 2,
+     "xp": 67.47
+    },
+    {
+     "gw": 22,
+     "buys": [
+      385
+     ],
+     "sells": [
+      1
+     ],
+     "chip": null,
+     "squad": [
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      385,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      385,
+      4,
+      229,
+      115,
+      236,
+      339,
+      124,
+      15,
+      411,
+      346,
+      166
+     ],
+     "bench": [
+      496,
+      504,
+      453,
+      656
+     ],
+     "captain": 411,
+     "vice": 346,
+     "hits": 0,
+     "free_transfers": 1,
+     "bank": 11,
+     "xp": 52.59
+    },
+    {
+     "gw": 23,
+     "buys": [],
+     "sells": [],
+     "chip": null,
+     "squad": [
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      385,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      385,
+      229,
+      115,
+      4,
+      339,
+      236,
+      124,
+      453,
+      346,
+      411,
+      166
+     ],
+     "bench": [
+      496,
+      504,
+      15,
+      656
+     ],
+     "captain": 346,
+     "vice": 411,
+     "hits": 0,
+     "free_transfers": 1,
+     "bank": 11,
+     "xp": 52.96
+    },
+    {
+     "gw": 24,
+     "buys": [],
+     "sells": [],
+     "chip": null,
+     "squad": [
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      385,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      385,
+      229,
+      4,
+      115,
+      236,
+      339,
+      453,
+      124,
+      411,
+      346,
+      166
+     ],
+     "bench": [
+      496,
+      504,
+      15,
+      656
+     ],
+     "captain": 411,
+     "vice": 346,
+     "hits": 0,
+     "free_transfers": 2,
+     "bank": 11,
+     "xp": 54.46
+    },
+    {
+     "gw": 25,
+     "buys": [],
+     "sells": [],
+     "chip": null,
+     "squad": [
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      385,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      385,
+      4,
+      229,
+      115,
+      236,
+      339,
+      453,
+      124,
+      411,
+      346,
+      166
+     ],
+     "bench": [
+      496,
+      15,
+      504,
+      656
+     ],
+     "captain": 411,
+     "vice": 346,
+     "hits": 0,
+     "free_transfers": 3,
+     "bank": 11,
+     "xp": 54.25
+    }
+   ]
+  },
+  {
+   "label": "other_transfer",
+   "objective": 257.13,
+   "xp_next": 51.34,
+   "xp_horizon": 333.07,
+   "weeks": [
+    {
+     "gw": 20,
+     "buys": [
+      166,
+      339
+     ],
+     "sells": [
+      95,
+      465
+     ],
+     "chip": null,
+     "squad": [
+      1,
+      4,
+      15,
+      60,
+      115,
+      124,
+      166,
+      236,
+      339,
+      346,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      1,
+      4,
+      115,
+      504,
+      236,
+      339,
+      453,
+      124,
+      411,
+      346,
+      166
+     ],
+     "bench": [
+      496,
+      15,
+      656,
+      60
+     ],
+     "captain": 411,
+     "vice": 346,
+     "hits": 0,
+     "free_transfers": 2,
+     "bank": 4,
+     "xp": 51.34
+    },
+    {
+     "gw": 21,
+     "buys": [
+      229
+     ],
+     "sells": [
+      60
+     ],
+     "chip": "bboost",
+     "squad": [
+      1,
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      1,
+      229,
+      4,
+      115,
+      236,
+      339,
+      453,
+      124,
+      411,
+      346,
+      166
+     ],
+     "bench": [
+      496,
+      15,
+      504,
+      656
+     ],
+     "captain": 411,
+     "vice": 346,
+     "hits": 0,
+     "free_transfers": 1,
+     "bank": 2,
+     "xp": 67.47
+    },
+    {
+     "gw": 22,
+     "buys": [
+      385
+     ],
+     "sells": [
+      1
+     ],
+     "chip": null,
+     "squad": [
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      385,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      385,
+      4,
+      229,
+      115,
+      236,
+      339,
+      124,
+      15,
+      411,
+      346,
+      166
+     ],
+     "bench": [
+      496,
+      504,
+      453,
+      656
+     ],
+     "captain": 411,
+     "vice": 346,
+     "hits": 0,
+     "free_transfers": 1,
+     "bank": 11,
+     "xp": 52.59
+    },
+    {
+     "gw": 23,
+     "buys": [],
+     "sells": [],
+     "chip": null,
+     "squad": [
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      385,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      385,
+      229,
+      115,
+      4,
+      339,
+      236,
+      124,
+      453,
+      346,
+      411,
+      166
+     ],
+     "bench": [
+      496,
+      504,
+      15,
+      656
+     ],
+     "captain": 346,
+     "vice": 411,
+     "hits": 0,
+     "free_transfers": 1,
+     "bank": 11,
+     "xp": 52.96
+    },
+    {
+     "gw": 24,
+     "buys": [],
+     "sells": [],
+     "chip": null,
+     "squad": [
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      385,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      385,
+      229,
+      4,
+      115,
+      236,
+      339,
+      453,
+      124,
+      411,
+      346,
+      166
+     ],
+     "bench": [
+      496,
+      504,
+      15,
+      656
+     ],
+     "captain": 411,
+     "vice": 346,
+     "hits": 0,
+     "free_transfers": 2,
+     "bank": 11,
+     "xp": 54.46
+    },
+    {
+     "gw": 25,
+     "buys": [],
+     "sells": [],
+     "chip": null,
+     "squad": [
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      385,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      385,
+      4,
+      229,
+      115,
+      236,
+      339,
+      453,
+      124,
+      411,
+      346,
+      166
+     ],
+     "bench": [
+      496,
+      15,
+      504,
+      656
+     ],
+     "captain": 411,
+     "vice": 346,
+     "hits": 0,
+     "free_transfers": 3,
+     "bank": 11,
+     "xp": 54.25
+    }
+   ]
+  },
+  {
+   "label": "hit",
+   "objective": 253.66,
+   "xp_next": 61.37,
+   "xp_horizon": 330.85,
+   "weeks": [
+    {
+     "gw": 20,
+     "buys": [
+      166,
+      229,
+      339
+     ],
+     "sells": [
+      60,
+      95,
+      465
+     ],
+     "chip": "bboost",
+     "squad": [
+      1,
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      1,
+      4,
+      229,
+      115,
+      236,
+      339,
+      453,
+      124,
+      411,
+      346,
+      166
+     ],
+     "bench": [
+      496,
+      504,
+      15,
+      656
+     ],
+     "captain": 411,
+     "vice": 346,
+     "hits": 1,
+     "free_transfers": 2,
+     "bank": 2,
+     "xp": 61.37
+    },
+    {
+     "gw": 21,
+     "buys": [
+      385
+     ],
+     "sells": [
+      1
+     ],
+     "chip": null,
+     "squad": [
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      385,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      385,
+      229,
+      4,
+      115,
+      236,
+      339,
+      453,
+      124,
+      411,
+      346,
+      166
+     ],
+     "bench": [
+      496,
+      15,
+      504,
+      656
+     ],
+     "captain": 411,
+     "vice": 346,
+     "hits": 0,
+     "free_transfers": 1,
+     "bank": 11,
+     "xp": 55.23
+    },
+    {
+     "gw": 22,
+     "buys": [],
+     "sells": [],
+     "chip": null,
+     "squad": [
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      385,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      385,
+      4,
+      229,
+      115,
+      236,
+      339,
+      124,
+      15,
+      411,
+      346,
+      166
+     ],
+     "bench": [
+      496,
+      504,
+      453,
+      656
+     ],
+     "captain": 411,
+     "vice": 346,
+     "hits": 0,
+     "free_transfers": 1,
+     "bank": 11,
+     "xp": 52.59
+    },
+    {
+     "gw": 23,
+     "buys": [],
+     "sells": [],
+     "chip": null,
+     "squad": [
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      385,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      385,
+      229,
+      115,
+      4,
+      339,
+      236,
+      124,
+      453,
+      346,
+      411,
+      166
+     ],
+     "bench": [
+      496,
+      504,
+      15,
+      656
+     ],
+     "captain": 346,
+     "vice": 411,
+     "hits": 0,
+     "free_transfers": 2,
+     "bank": 11,
+     "xp": 52.96
+    },
+    {
+     "gw": 24,
+     "buys": [],
+     "sells": [],
+     "chip": null,
+     "squad": [
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      385,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      385,
+      229,
+      4,
+      115,
+      236,
+      339,
+      453,
+      124,
+      411,
+      346,
+      166
+     ],
+     "bench": [
+      496,
+      504,
+      15,
+      656
+     ],
+     "captain": 411,
+     "vice": 346,
+     "hits": 0,
+     "free_transfers": 3,
+     "bank": 11,
+     "xp": 54.46
+    },
+    {
+     "gw": 25,
+     "buys": [],
+     "sells": [],
+     "chip": null,
+     "squad": [
+      4,
+      15,
+      115,
+      124,
+      166,
+      229,
+      236,
+      339,
+      346,
+      385,
+      411,
+      453,
+      496,
+      504,
+      656
+     ],
+     "lineup": [
+      385,
+      4,
+      229,
+      115,
+      236,
+      339,
+      453,
+      124,
+      411,
+      346,
+      166
+     ],
+     "bench": [
+      496,
+      15,
+      504,
+      656
+     ],
+     "captain": 411,
+     "vice": 346,
+     "hits": 0,
+     "free_transfers": 4,
+     "bank": 11,
+     "xp": 54.25
+    }
+   ]
+  }
+ ],
+ "players": {
+  "1": {
+   "name": "Raya",
+   "team": "ARS",
+   "pos": "GK",
+   "price": 6.2,
+   "sell_price": 6.2,
+   "status": "a",
+   "chance": 100,
+   "news": "",
+   "form": 1.8,
+   "xp": {
+    "20": 3.38,
+    "21": 3.38,
+    "22": 3.38,
+    "23": 3.02,
+    "24": 3.2,
+    "25": 3.55
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "BRE",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "21": [
+     {
+      "opp": "HUL",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "22": [
+     {
+      "opp": "NEW",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "23": [
+     {
+      "opp": "MCI",
+      "home": false,
+      "fdr": 5
+     }
+    ],
+    "24": [
+     {
+      "opp": "LIV",
+      "home": true,
+      "fdr": 4
+     }
+    ],
+    "25": [
+     {
+      "opp": "IPS",
+      "home": false,
+      "fdr": 2
+     }
+    ]
+   }
+  },
+  "4": {
+   "name": "Gabriel",
+   "team": "ARS",
+   "pos": "DEF",
+   "price": 8.4,
+   "sell_price": 8.2,
+   "status": "a",
+   "chance": null,
+   "news": "",
+   "form": 3.2,
+   "xp": {
+    "20": 4.4,
+    "21": 4.4,
+    "22": 4.4,
+    "23": 3.84,
+    "24": 4.12,
+    "25": 4.68
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "BRE",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "21": [
+     {
+      "opp": "HUL",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "22": [
+     {
+      "opp": "NEW",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "23": [
+     {
+      "opp": "MCI",
+      "home": false,
+      "fdr": 5
+     }
+    ],
+    "24": [
+     {
+      "opp": "LIV",
+      "home": true,
+      "fdr": 4
+     }
+    ],
+    "25": [
+     {
+      "opp": "IPS",
+      "home": false,
+      "fdr": 2
+     }
+    ]
+   }
+  },
+  "15": {
+   "name": "Ødegaard",
+   "team": "ARS",
+   "pos": "MID",
+   "price": 6.9,
+   "sell_price": 6.8,
+   "status": "a",
+   "chance": null,
+   "news": "",
+   "form": 4.8,
+   "xp": {
+    "20": 3.73,
+    "21": 3.73,
+    "22": 3.73,
+    "23": 3.3,
+    "24": 3.51,
+    "25": 3.94
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "BRE",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "21": [
+     {
+      "opp": "HUL",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "22": [
+     {
+      "opp": "NEW",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "23": [
+     {
+      "opp": "MCI",
+      "home": false,
+      "fdr": 5
+     }
+    ],
+    "24": [
+     {
+      "opp": "LIV",
+      "home": true,
+      "fdr": 4
+     }
+    ],
+    "25": [
+     {
+      "opp": "IPS",
+      "home": false,
+      "fdr": 2
+     }
+    ]
+   }
+  },
+  "60": {
+   "name": "Hill",
+   "team": "BOU",
+   "pos": "DEF",
+   "price": 5.9,
+   "sell_price": 5.9,
+   "status": "d",
+   "chance": 75,
+   "news": "Head injury - 75% chance of playing",
+   "form": 3.0,
+   "xp": {
+    "20": 2.24,
+    "21": 2.79,
+    "22": 2.91,
+    "23": 3.35,
+    "24": 2.99,
+    "25": 3.17
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "BHA",
+      "home": false,
+      "fdr": 4
+     }
+    ],
+    "21": [
+     {
+      "opp": "IPS",
+      "home": true,
+      "fdr": 2
+     }
+    ],
+    "22": [
+     {
+      "opp": "NFO",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "23": [
+     {
+      "opp": "FUL",
+      "home": true,
+      "fdr": 2
+     }
+    ],
+    "24": [
+     {
+      "opp": "LEE",
+      "home": false,
+      "fdr": 4
+     }
+    ],
+    "25": [
+     {
+      "opp": "AVL",
+      "home": false,
+      "fdr": 3
+     }
+    ]
+   }
+  },
+  "95": {
+   "name": "O.Dango",
+   "team": "BRE",
+   "pos": "MID",
+   "price": 6.4,
+   "sell_price": 6.4,
+   "status": "a",
+   "chance": null,
+   "news": "",
+   "form": 2.8,
+   "xp": {
+    "20": 2.34,
+    "21": 2.48,
+    "22": 2.62,
+    "23": 2.76,
+    "24": 2.62,
+    "25": 2.76
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "ARS",
+      "home": false,
+      "fdr": 5
+     }
+    ],
+    "21": [
+     {
+      "opp": "BHA",
+      "home": true,
+      "fdr": 4
+     }
+    ],
+    "22": [
+     {
+      "opp": "EVE",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "23": [
+     {
+      "opp": "MUN",
+      "home": true,
+      "fdr": 2
+     }
+    ],
+    "24": [
+     {
+      "opp": "NFO",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "25": [
+     {
+      "opp": "CRY",
+      "home": false,
+      "fdr": 2
+     }
+    ]
+   }
+  },
+  "115": {
+   "name": "De Cuyper",
+   "team": "BHA",
+   "pos": "DEF",
+   "price": 5.9,
+   "sell_price": 5.6,
+   "status": "a",
+   "chance": null,
+   "news": "",
+   "form": 5.7,
+   "xp": {
+    "20": 4.1,
+    "21": 3.85,
+    "22": 3.85,
+    "23": 4.1,
+    "24": 4.1,
+    "25": 4.1
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "BOU",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "21": [
+     {
+      "opp": "BRE",
+      "home": false,
+      "fdr": 4
+     }
+    ],
+    "22": [
+     {
+      "opp": "MCI",
+      "home": true,
+      "fdr": 4
+     }
+    ],
+    "23": [
+     {
+      "opp": "NEW",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "24": [
+     {
+      "opp": "HUL",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "25": [
+     {
+      "opp": "MUN",
+      "home": false,
+      "fdr": 3
+     }
+    ]
+   }
+  },
+  "124": {
+   "name": "Groß",
+   "team": "BHA",
+   "pos": "MID",
+   "price": 6.4,
+   "sell_price": 6.1,
+   "status": "a",
+   "chance": null,
+   "news": "",
+   "form": 4.8,
+   "xp": {
+    "20": 4.04,
+    "21": 3.8,
+    "22": 3.8,
+    "23": 4.04,
+    "24": 4.04,
+    "25": 4.04
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "BOU",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "21": [
+     {
+      "opp": "BRE",
+      "home": false,
+      "fdr": 4
+     }
+    ],
+    "22": [
+     {
+      "opp": "MCI",
+      "home": true,
+      "fdr": 4
+     }
+    ],
+    "23": [
+     {
+      "opp": "NEW",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "24": [
+     {
+      "opp": "HUL",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "25": [
+     {
+      "opp": "MUN",
+      "home": false,
+      "fdr": 3
+     }
+    ]
+   }
+  },
+  "166": {
+   "name": "N.Jackson",
+   "team": "AVL",
+   "pos": "FWD",
+   "price": 7.0,
+   "sell_price": null,
+   "status": "a",
+   "chance": null,
+   "news": "",
+   "form": 5.7,
+   "xp": {
+    "20": 4.03,
+    "21": 4.27,
+    "22": 4.27,
+    "23": 4.27,
+    "24": 4.03,
+    "25": 4.03
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "EVE",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "21": [
+     {
+      "opp": "MUN",
+      "home": true,
+      "fdr": 2
+     }
+    ],
+    "22": [
+     {
+      "opp": "FUL",
+      "home": false,
+      "fdr": 2
+     }
+    ],
+    "23": [
+     {
+      "opp": "IPS",
+      "home": true,
+      "fdr": 2
+     }
+    ],
+    "24": [
+     {
+      "opp": "SUN",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "25": [
+     {
+      "opp": "BOU",
+      "home": true,
+      "fdr": 3
+     }
+    ]
+   }
+  },
+  "229": {
+   "name": "Tarkowski",
+   "team": "EVE",
+   "pos": "DEF",
+   "price": 6.1,
+   "sell_price": null,
+   "status": "a",
+   "chance": 100,
+   "news": "",
+   "form": 2.5,
+   "xp": {
+    "20": 4.36,
+    "21": 4.59,
+    "22": 4.36,
+    "23": 4.12,
+    "24": 4.36,
+    "25": 4.36
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "AVL",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "21": [
+     {
+      "opp": "COV",
+      "home": false,
+      "fdr": 2
+     }
+    ],
+    "22": [
+     {
+      "opp": "BRE",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "23": [
+     {
+      "opp": "LIV",
+      "home": false,
+      "fdr": 4
+     }
+    ],
+    "24": [
+     {
+      "opp": "NEW",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "25": [
+     {
+      "opp": "LEE",
+      "home": true,
+      "fdr": 3
+     }
+    ]
+   }
+  },
+  "236": {
+   "name": "Dewsbury-Hall",
+   "team": "EVE",
+   "pos": "MID",
+   "price": 6.5,
+   "sell_price": 6.5,
+   "status": "a",
+   "chance": null,
+   "news": "",
+   "form": 3.5,
+   "xp": {
+    "20": 4.49,
+    "21": 4.73,
+    "22": 4.49,
+    "23": 4.24,
+    "24": 4.49,
+    "25": 4.49
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "AVL",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "21": [
+     {
+      "opp": "COV",
+      "home": false,
+      "fdr": 2
+     }
+    ],
+    "22": [
+     {
+      "opp": "BRE",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "23": [
+     {
+      "opp": "LIV",
+      "home": false,
+      "fdr": 4
+     }
+    ],
+    "24": [
+     {
+      "opp": "NEW",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "25": [
+     {
+      "opp": "LEE",
+      "home": true,
+      "fdr": 3
+     }
+    ]
+   }
+  },
+  "339": {
+   "name": "Longstaff",
+   "team": "LEE",
+   "pos": "MID",
+   "price": 4.8,
+   "sell_price": null,
+   "status": "a",
+   "chance": null,
+   "news": "",
+   "form": 5.0,
+   "xp": {
+    "20": 4.22,
+    "21": 4.47,
+    "22": 4.47,
+    "23": 4.71,
+    "24": 4.47,
+    "25": 4.47
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "MCI",
+      "home": true,
+      "fdr": 4
+     }
+    ],
+    "21": [
+     {
+      "opp": "TOT",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "22": [
+     {
+      "opp": "CHE",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "23": [
+     {
+      "opp": "COV",
+      "home": false,
+      "fdr": 2
+     }
+    ],
+    "24": [
+     {
+      "opp": "BOU",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "25": [
+     {
+      "opp": "EVE",
+      "home": false,
+      "fdr": 3
+     }
+    ]
+   }
+  },
+  "346": {
+   "name": "Calvert-Lewin",
+   "team": "LEE",
+   "pos": "FWD",
+   "price": 6.6,
+   "sell_price": 6.3,
+   "status": "a",
+   "chance": 100,
+   "news": "",
+   "form": 7.7,
+   "xp": {
+    "20": 4.6,
+    "21": 4.89,
+    "22": 4.89,
+    "23": 5.17,
+    "24": 4.89,
+    "25": 4.89
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "MCI",
+      "home": true,
+      "fdr": 4
+     }
+    ],
+    "21": [
+     {
+      "opp": "TOT",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "22": [
+     {
+      "opp": "CHE",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "23": [
+     {
+      "opp": "COV",
+      "home": false,
+      "fdr": 2
+     }
+    ],
+    "24": [
+     {
+      "opp": "BOU",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "25": [
+     {
+      "opp": "EVE",
+      "home": false,
+      "fdr": 3
+     }
+    ]
+   }
+  },
+  "385": {
+   "name": "Trafford",
+   "team": "LEE",
+   "pos": "GK",
+   "price": 5.3,
+   "sell_price": null,
+   "status": "a",
+   "chance": null,
+   "news": "",
+   "form": 4.8,
+   "xp": {
+    "20": 3.93,
+    "21": 4.14,
+    "22": 4.14,
+    "23": 4.36,
+    "24": 4.14,
+    "25": 4.14
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "MCI",
+      "home": true,
+      "fdr": 4
+     }
+    ],
+    "21": [
+     {
+      "opp": "TOT",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "22": [
+     {
+      "opp": "CHE",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "23": [
+     {
+      "opp": "COV",
+      "home": false,
+      "fdr": 2
+     }
+    ],
+    "24": [
+     {
+      "opp": "BOU",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "25": [
+     {
+      "opp": "EVE",
+      "home": false,
+      "fdr": 3
+     }
+    ]
+   }
+  },
+  "411": {
+   "name": "Haaland",
+   "team": "MCI",
+   "pos": "FWD",
+   "price": 15.9,
+   "sell_price": 15.7,
+   "status": "a",
+   "chance": 100,
+   "news": "",
+   "form": 6.5,
+   "xp": {
+    "20": 5.1,
+    "21": 5.88,
+    "22": 5.1,
+    "23": 5.1,
+    "24": 5.88,
+    "25": 5.49
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "LEE",
+      "home": false,
+      "fdr": 4
+     }
+    ],
+    "21": [
+     {
+      "opp": "NFO",
+      "home": true,
+      "fdr": 2
+     }
+    ],
+    "22": [
+     {
+      "opp": "BHA",
+      "home": false,
+      "fdr": 4
+     }
+    ],
+    "23": [
+     {
+      "opp": "ARS",
+      "home": true,
+      "fdr": 4
+     }
+    ],
+    "24": [
+     {
+      "opp": "FUL",
+      "home": false,
+      "fdr": 2
+     }
+    ],
+    "25": [
+     {
+      "opp": "TOT",
+      "home": false,
+      "fdr": 3
+     }
+    ]
+   }
+  },
+  "453": {
+   "name": "Barnes",
+   "team": "NEW",
+   "pos": "MID",
+   "price": 6.8,
+   "sell_price": 6.7,
+   "status": "a",
+   "chance": null,
+   "news": "",
+   "form": 6.7,
+   "xp": {
+    "20": 4.08,
+    "21": 4.33,
+    "22": 3.58,
+    "23": 3.83,
+    "24": 4.08,
+    "25": 4.08
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "MUN",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "21": [
+     {
+      "opp": "FUL",
+      "home": true,
+      "fdr": 2
+     }
+    ],
+    "22": [
+     {
+      "opp": "ARS",
+      "home": false,
+      "fdr": 5
+     }
+    ],
+    "23": [
+     {
+      "opp": "BHA",
+      "home": true,
+      "fdr": 4
+     }
+    ],
+    "24": [
+     {
+      "opp": "EVE",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "25": [
+     {
+      "opp": "CHE",
+      "home": true,
+      "fdr": 3
+     }
+    ]
+   }
+  },
+  "465": {
+   "name": "Osula",
+   "team": "NEW",
+   "pos": "FWD",
+   "price": 5.8,
+   "sell_price": 5.8,
+   "status": "a",
+   "chance": 100,
+   "news": "",
+   "form": 0.8,
+   "xp": {
+    "20": 0.79,
+    "21": 0.81,
+    "22": 0.75,
+    "23": 0.77,
+    "24": 0.79,
+    "25": 0.79
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "MUN",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "21": [
+     {
+      "opp": "FUL",
+      "home": true,
+      "fdr": 2
+     }
+    ],
+    "22": [
+     {
+      "opp": "ARS",
+      "home": false,
+      "fdr": 5
+     }
+    ],
+    "23": [
+     {
+      "opp": "BHA",
+      "home": true,
+      "fdr": 4
+     }
+    ],
+    "24": [
+     {
+      "opp": "EVE",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "25": [
+     {
+      "opp": "CHE",
+      "home": true,
+      "fdr": 3
+     }
+    ]
+   }
+  },
+  "496": {
+   "name": "Kinsky",
+   "team": "TOT",
+   "pos": "GK",
+   "price": 4.5,
+   "sell_price": 4.4,
+   "status": "a",
+   "chance": null,
+   "news": "",
+   "form": 3.0,
+   "xp": {
+    "20": 3.05,
+    "21": 2.92,
+    "22": 3.05,
+    "23": 3.05,
+    "24": 3.05,
+    "25": 2.79
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "FUL",
+      "home": false,
+      "fdr": 2
+     }
+    ],
+    "21": [
+     {
+      "opp": "LEE",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "22": [
+     {
+      "opp": "CRY",
+      "home": false,
+      "fdr": 2
+     }
+    ],
+    "23": [
+     {
+      "opp": "SUN",
+      "home": true,
+      "fdr": 2
+     }
+    ],
+    "24": [
+     {
+      "opp": "IPS",
+      "home": false,
+      "fdr": 2
+     }
+    ],
+    "25": [
+     {
+      "opp": "MCI",
+      "home": true,
+      "fdr": 4
+     }
+    ]
+   }
+  },
+  "504": {
+   "name": "Vuskovic",
+   "team": "BHA",
+   "pos": "DEF",
+   "price": 5.7,
+   "sell_price": 5.6,
+   "status": "a",
+   "chance": 100,
+   "news": "",
+   "form": 5.2,
+   "xp": {
+    "20": 3.81,
+    "21": 3.59,
+    "22": 3.59,
+    "23": 3.81,
+    "24": 3.81,
+    "25": 3.81
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "BOU",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "21": [
+     {
+      "opp": "BRE",
+      "home": false,
+      "fdr": 4
+     }
+    ],
+    "22": [
+     {
+      "opp": "MCI",
+      "home": true,
+      "fdr": 4
+     }
+    ],
+    "23": [
+     {
+      "opp": "NEW",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "24": [
+     {
+      "opp": "HUL",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "25": [
+     {
+      "opp": "MUN",
+      "home": false,
+      "fdr": 3
+     }
+    ]
+   }
+  },
+  "656": {
+   "name": "Mfuni",
+   "team": "COV",
+   "pos": "DEF",
+   "price": 4.0,
+   "sell_price": 4.0,
+   "status": "a",
+   "chance": null,
+   "news": "",
+   "form": 0.8,
+   "xp": {
+    "20": 2.89,
+    "21": 2.77,
+    "22": 2.77,
+    "23": 2.77,
+    "24": 2.89,
+    "25": 2.66
+   },
+   "fixtures": {
+    "20": [
+     {
+      "opp": "IPS",
+      "home": false,
+      "fdr": 2
+     }
+    ],
+    "21": [
+     {
+      "opp": "EVE",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "22": [
+     {
+      "opp": "SUN",
+      "home": false,
+      "fdr": 3
+     }
+    ],
+    "23": [
+     {
+      "opp": "LEE",
+      "home": true,
+      "fdr": 3
+     }
+    ],
+    "24": [
+     {
+      "opp": "CRY",
+      "home": false,
+      "fdr": 2
+     }
+    ],
+    "25": [
+     {
+      "opp": "LIV",
+      "home": true,
+      "fdr": 4
+     }
+    ]
+   }
+  }
+ },
+ "flags": [
+  {
+   "element": 60,
+   "status": "d",
+   "chance": 75,
+   "news": "Head injury - 75% chance of playing"
+  }
+ ],
+ "mode": "morning",
+ "deadline_run": false,
+ "refresh_run": false,
+ "emailed": false
+}
